@@ -1,0 +1,7 @@
+def linear_layer_forward(X: list, W: list, b: list) -> list:
+    """
+    Returns the affine transformation for every input row.
+    """
+    X=np.asarray(X)
+    W=np.asarray(W)
+    return np.add(np.matmul(X,W),b)
